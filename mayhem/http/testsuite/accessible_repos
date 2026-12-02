@@ -1,0 +1,3 @@
+GET /accessible-repos/?repo_id={R} HTTP/1.1
+Authorization: Token {T}
+
