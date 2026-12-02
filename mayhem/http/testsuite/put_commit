@@ -1,0 +1,5 @@
+PUT /repo/{R}/commit/0123456789abcdef0123456789abcdef01234567 HTTP/1.1
+Seafile-Repo-Token: {T}
+Content-Length: 429
+
+{"commit_id": "0123456789abcdef0123456789abcdef01234567", "root_id": "0000000000000000000000000000000000000000", "repo_id": "{R}", "creator_name": "fuzz@example.com", "creator": "0000000000000000000000000000000000000000", "description": "x", "ctime": 1, "parent_id": null, "second_parent_id": null, "repo_name": "fuzz", "repo_desc": "", "repo_category": null, "no_local_history": 1, "version": 1}
