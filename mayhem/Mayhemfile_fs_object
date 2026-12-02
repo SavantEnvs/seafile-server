@@ -1,0 +1,9 @@
+project: savantenvs/seafile-server
+target: fs-object
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fs-object/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_fs_object
+    libfuzzer: true
+    timeout: 10
